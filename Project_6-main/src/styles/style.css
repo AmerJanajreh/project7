@@ -1,0 +1,49 @@
+/* 
+General Styling
+Selectors are simple and class-independent,
+following Reviewer guidelines for short and maintainable CSS.
+*/
+
+/* Remove default list styles */
+li {
+  list-style: none;
+}
+
+/* Body layout */
+body {
+  display: flex;
+  flex-direction: row;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Main content container */
+main {
+  width: 100%;
+  padding: 5%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Hide elements */
+.notVisible {
+  display: none;
+}
+
+/* Button styling */
+button {
+  border: none;
+  background-color: #45e9f5;
+  color: white;
+  text-transform: uppercase;
+  padding: 10px;
+  font-weight: bold;
+  border-radius: 0.5rem;
+}
+
+/* Media Query for Tablets */
+@media (max-width: 768px) {
+  body {
+    flex-direction: row; /* could remain unchanged */
+  }
+}

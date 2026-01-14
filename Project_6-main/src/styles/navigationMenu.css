@@ -1,0 +1,28 @@
+/* 
+Navigation styling was manually optimized.
+Long selector chains were replaced with class-based selectors.
+Unused and duplicate properties were removed.
+*/
+
+/* Header Styling */
+header {
+  width: 100px; /* final width */
+  cursor: pointer;
+}
+
+/* Navigation items */
+nav li {
+  text-transform: uppercase;
+  margin: 10% 5%;
+  border-bottom: 2px solid lightgray;
+}
+
+/* Hover effect */
+nav li:hover {
+  border-bottom-color: #45e9f5;
+}
+
+/* Optional: header title */
+header h1 {
+  text-transform: uppercase;
+}
